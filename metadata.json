@@ -1,0 +1,6 @@
+{
+  "name": "SportsX",
+  "description": "Ultra-fast and secure sports live streaming app with dynamic content management, real-time VS match cards, scrolling notification engine, forced monetization, and stealth-mode secure admin gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
